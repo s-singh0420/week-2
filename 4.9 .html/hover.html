@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+    <style>
+        .box{
+            float: left;
+            margin: auto;
+            height: 200px;
+            width: 200px;
+            border: 4px dotted red;
+            box-shadow: 10px 10px 10px 10px red;
+            margin: 20px;
+        }
+        .box:hover{
+            box-shadow: 0 0 20px 5px blue;
+           
+        }
+        .box:hover:nth-child(4){
+            box-shadow: 0 0 20px 5px green;
+        }
+    </style>
+</head>
+<body>
+    
+    <div class="box"></div>
+    <div class="box"></div>
+    <div class="box"></div>
+    <div class="box"></div>
+</body>
+</html>
